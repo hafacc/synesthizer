@@ -468,4 +468,18 @@
       error = message;
     }}
   />
+  <footer class="flex justify-center gap-4 text-xs text-muted">
+    <a
+      class="underline-offset-2 hover:text-ink hover:underline"
+      href="https://github.com/hafacc/synesthizer/issues"
+      target="_blank"
+      rel="noreferrer">Feedback</a
+    >
+    <a
+      class="underline-offset-2 hover:text-ink hover:underline"
+      href="https://github.com/hafacc/synesthizer"
+      target="_blank"
+      rel="noreferrer">Source</a
+    >
+  </footer>
 </div>
