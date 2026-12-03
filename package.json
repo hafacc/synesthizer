@@ -24,7 +24,7 @@
     "mode-watcher": "^1.1.0",
     "svelte-file-dropzone": "^2.0.9",
     "svg2pdf.js": "^2.8.1",
-    "three": "^0.186.1",
+    "three": "^0.187.0",
     "tone": "^15.1.22",
     "uuid": "^14.0.3"
   },
@@ -36,7 +36,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/bun": "^1.4.5",
     "@types/node": "^26.6.6",
-    "@types/three": "^0.186.0",
+    "@types/three": "^0.187.0",
     "svelte": "^5.57.3",
     "svelte-check": "^4.7.8",
     "tailwindcss": "^4.3.5",
