@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@fontsource-variable/hanken-grotesk": "^5.3.0",
-    "@lucide/svelte": "^1.52.0",
+    "@lucide/svelte": "^1.80.0",
     "abcjs": "^6.7.2",
     "bits-ui": "^2.22.0",
     "core-js": "^3.51.0",
