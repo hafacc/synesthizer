@@ -23,7 +23,7 @@
     "mediabunny": "^1.66.5",
     "mode-watcher": "^1.1.0",
     "svelte-file-dropzone": "^2.0.9",
-    "svg2pdf.js": "^2.8.1",
+    "svg2pdf.js": "^2.9.0",
     "three": "^0.186.1",
     "tone": "^15.1.22",
     "uuid": "^14.0.3"
